@@ -7,7 +7,9 @@ DOI: https://doi.org/10.3390/ph17050612
 Canvas size: 1200 × 628 px | Colours: Coral red · Teal green · Purple | Font: Poppins or Montserrat
 
 Zone layout (3 columns across the canvas)
-ZoneWidthContentZone 1 — Bloodstream~340 pxDrug blocked, NP properties, surface coatingsZone 2 — BBB Wall~160 pxTight junctions, receptors, transcytosis arrowZone 3 — Brain~700 pxDrug released, diseases treated, clinical future
+ZoneWidthContent Zone 1 — Bloodstream ~340 px Drug blocked, NP properties, surface coatings
+Zone 2 — BBB Wall ~160 px Tight junctions, receptors, transcytosis arrow
+Zone 3 — Brain ~700 px Drug released, diseases treated, clinical future
 
 Canva Pro Protocol (Recommended — 300 DPI, no watermark)
 Step 1 — Setup
